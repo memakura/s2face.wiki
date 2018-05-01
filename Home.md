@@ -31,7 +31,7 @@
 - 新たに作成するとき
     1. Scratch2 offline editor でシフトキーを押しながら「ファイル」->「実験的なHTTP拡張を読み込み」を選んでください．
     1. "C:\Program Files\s2face\00scratch\s2face_JA.s2e" を選択してください．（このファイルはデスクトップなど，別の分かりやすい場所にコピーしておいてもよいです．)
-        - [s2face_JA.s2e](https://github.com/memakura/s2face/blob/master/00scratch/s2face_JA.s2e)からもダウンロードできます．（右クリックの「名前を付けてリンク先を保存」などで保存できます．）
+        - [s2face_JA.s2e](https://github.com/memakura/s2face/raw/master/00scratch/s2face_JA.s2e)からもダウンロードできます．（右クリックの「名前を付けてリンク先を保存」などで保存できます．）
 
 ## ブロックの説明
 <dl>
