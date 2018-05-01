@@ -3,8 +3,7 @@
 - OpenCV を使っています．
 - ひとまず Windows (64bit) 版です．
 
-<img width="196" alt="s2face" src="https://github.com/memakura/s2face/blob/master/images/ScratchFace.png">
-[<img width="480" alt="block_and_sample" src="https://github.com/memakura/s2face/blob/master/images/block_and_sample_JA.png">](https://github.com/memakura/s2face/blob/master/images/block_and_sample_JA.png)
+<img width="196" alt="s2face" src="https://github.com/memakura/s2face/blob/master/images/ScratchFace.png"> [<img width="480" alt="block_and_sample" src="https://github.com/memakura/s2face/blob/master/images/block_and_sample_JA.png">](https://github.com/memakura/s2face/blob/master/images/block_and_sample_JA.png)
 
 
 ## インストール方法
@@ -28,11 +27,11 @@
 ## デモおよび Scratch でのプロジェクトの作り方
 - 以下のデモが参考になります．
     - "C:\Program Files\s2face\00scratch\s2face_demo.sb2"
-    - [s2face_demo.sb2](https://github.com/memakura/s2face/00scratch/s2face_demo.sb2)からもダウンロードできます．
+    - [s2face_demo.sb2](https://github.com/memakura/s2face/raw/master/00scratch/s2face_demo.sb2)からもダウンロードできます．
 - 新たに作成するとき
     1. Scratch2 offline editor でシフトキーを押しながら「ファイル」->「実験的なHTTP拡張を読み込み」を選んでください．
     1. "C:\Program Files\s2face\00scratch\s2face_JA.s2e" を選択してください．（このファイルはデスクトップなど，別の分かりやすい場所にコピーしておいてもよいです．)
-        - [s2face_JA.s2e](https://github.com/memakura/s2face/00scratch/s2face_JA.s2e)からもダウンロードできます．（右クリックの「名前を付けてリンク先を保存」などで保存できます．）
+        - [s2face_JA.s2e](https://github.com/memakura/s2face/blob/master/00scratch/s2face_JA.s2e)からもダウンロードできます．（右クリックの「名前を付けてリンク先を保存」などで保存できます．）
 
 ## ブロックの説明
 <dl>
