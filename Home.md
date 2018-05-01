@@ -27,7 +27,10 @@
 ## デモおよび Scratch でのプロジェクトの作り方
 - 以下のデモが参考になります．
     - "C:\Program Files\s2face\00scratch\s2face_demo.sb2"
-    - [s2face_demo.sb2](https://github.com/memakura/s2face/raw/master/00scratch/s2face_demo.sb2)からもダウンロードできます．
+        - [s2face_demo.sb2](https://github.com/memakura/s2face/raw/master/00scratch/s2face_demo.sb2)からもダウンロードできます．
+    - 旗を押すと，見つかった顔の位置に合わせて猫が動きます．
+    - 顔の大きさに合わせて猫の大きさも変わのので，カメラに近づいたり遠ざかったりしてみてください．
+    - 撮影画像のウィンドウで，実際に検出された顔の位置や大きさを確認できます．
 - 新たに作成するとき
     1. Scratch2 offline editor でシフトキーを押しながら「ファイル」->「実験的なHTTP拡張を読み込み」を選んでください．
     1. "C:\Program Files\s2face\00scratch\s2face_JA.s2e" を選択してください．（このファイルはデスクトップなど，別の分かりやすい場所にコピーしておいてもよいです．)
